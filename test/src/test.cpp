@@ -1,4 +1,5 @@
-#include <benchmarker/benchmarker.hpp>
-#include <catch2/catch_test_macros.hpp>
+#include <gtest/gtest.h>
 
-TEST_CASE("Header compiles") { SUCCEED(); }
+#include <landscape/landscape.hpp>
+
+TEST(Landscape, HeaderCompiles) { SUCCEED(); }

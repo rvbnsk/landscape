@@ -1,13 +1,13 @@
-[![CI](https://github.com/rvbnsk/benchmarker/actions/workflows/linux-build.yml/badge.svg)](https://github.com/rvbnsk/benchmarker/actions/workflows/linux-build.yml)
+[![CI](https://github.com/rvbnsk/landscape/actions/workflows/linux-build.yml/badge.svg)](https://github.com/rvbnsk/landscape/actions/workflows/linux-build.yml)
 
-# benchmarker
-Simple C++ benchmarker
+# landscape
+Header-only C++23 library for benchmarking and comparing optimization algorithms.
 
 # Building the project
 
 Prerequisites:
 - CMake in version 3.27.7 or higher
-- C++20 compatible compiler
+- C++23 compatible compiler
 
 1. Clone the repository.
 
