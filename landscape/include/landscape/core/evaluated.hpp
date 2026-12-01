@@ -4,7 +4,7 @@
 
 namespace lsc {
 
-// Candidate point paired with its objective value (lower is better).
+/// @brief Candidate point with its objective value (lower is better).
 template <class Point, std::floating_point Fitness = double>
 struct evaluated {
     Point point;

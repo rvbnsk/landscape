@@ -10,7 +10,7 @@
 
 namespace lsc {
 
-// One fully specified engine keeps runs reproducible across platforms.
+/// @brief Fully specified engine, so runs reproduce across platforms.
 using random_engine = std::mt19937_64;
 
 template <class S>
@@ -30,7 +30,7 @@ using space_t = typename P::space_type;
 template <class P>
 using problem_point_t = point_t<space_t<P>>;
 
-// Objective function over a search space, minimised.
+/// @brief Objective function over a search space, minimised.
 template <class P>
 concept Problem =
     requires { typename P::space_type; } && SearchSpace<space_t<P>>
@@ -51,8 +51,8 @@ concept CandidateRange =
     std::ranges::input_range<R>
     && std::convertible_to<std::ranges::range_reference_t<R>, Point>;
 
-// Ask/tell algorithm: proposes candidates, the framework evaluates them and
-// hands the results back.
+/// @brief Ask/tell algorithm: proposes candidates, the framework evaluates
+/// them and hands the results back.
 template <class A, class P>
 concept Solver = Problem<P>
                  && requires(
@@ -66,7 +66,7 @@ concept Solver = Problem<P>
                         solver.tell(results);
                     };
 
-// Stopping condition of a run.
+/// @brief Stopping condition of a run.
 template <class B, class Fitness = double>
 concept Budget =
     std::floating_point<Fitness>
@@ -74,7 +74,7 @@ concept Budget =
            { budget.exhausted(status) } -> std::convertible_to<bool>;
        };
 
-// Receives every batch of evaluations after the solver has been told.
+/// @brief Receives each batch of evaluations after the solver is told.
 template <class O, class P>
 concept Observer = Problem<P>
                    && requires(

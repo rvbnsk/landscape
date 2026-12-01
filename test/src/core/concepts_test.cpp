@@ -32,7 +32,7 @@ struct square {
     static double operator()(double x) { return x * x; }
 };
 
-// Works with any problem, as a reference solver should.
+/// @brief Works with any problem, as a reference solver should.
 struct sampler {
     template <lsc::Problem P>
     std::vector<lsc::problem_point_t<P>> ask(
