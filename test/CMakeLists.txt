@@ -6,6 +6,7 @@ FetchContent_Declare(
         googletest
         GIT_REPOSITORY https://github.com/google/googletest.git
         GIT_TAG        v1.17.0
+        SYSTEM
 )
 
 # Use the same CRT as the tests on MSVC
@@ -16,7 +17,16 @@ FetchContent_MakeAvailable(googletest)
 
 add_executable(${NAME})
 
-target_sources(${NAME} PRIVATE src/test.cpp)
+target_sources(${NAME} PRIVATE
+        src/test.cpp
+        src/core/concepts_test.cpp
+)
+
+# Warnings apply to the library headers through the tests, not to consumers.
+target_compile_options(${NAME} PRIVATE
+        "$<$<CXX_COMPILER_ID:MSVC>:/W4;/WX>"
+        "$<$<NOT:$<CXX_COMPILER_ID:MSVC>>:-Wall;-Wextra;-Wconversion;-Wpedantic;-Werror>"
+)
 
 target_link_libraries(${NAME} PRIVATE
         GTest::gtest_main
