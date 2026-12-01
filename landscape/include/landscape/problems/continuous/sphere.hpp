@@ -1,7 +1,4 @@
-#ifndef LSC_PROBLEMS_CONTINUOUS_SPHERE_HPP
-#define LSC_PROBLEMS_CONTINUOUS_SPHERE_HPP
+#pragma once
 
 namespace lsc {
 }  // namespace lsc
-
-#endif  // LSC_PROBLEMS_CONTINUOUS_SPHERE_HPP

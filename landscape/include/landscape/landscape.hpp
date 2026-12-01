@@ -1,5 +1,4 @@
-#ifndef LSC_LANDSCAPE_HPP
-#define LSC_LANDSCAPE_HPP
+#pragma once
 
 #include <landscape/core/concepts.hpp>
 #include <landscape/core/evaluated.hpp>
@@ -11,5 +10,3 @@
 #include <landscape/solvers/random_search.hpp>
 #include <landscape/space/real_box.hpp>
 #include <landscape/stats/descriptive.hpp>
-
-#endif  // LSC_LANDSCAPE_HPP

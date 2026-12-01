@@ -1,5 +1,4 @@
-#ifndef LSC_CORE_RUN_STATUS_HPP
-#define LSC_CORE_RUN_STATUS_HPP
+#pragma once
 
 #include <concepts>
 #include <cstddef>
@@ -15,5 +14,3 @@ struct run_status {
 };
 
 }  // namespace lsc
-
-#endif  // LSC_CORE_RUN_STATUS_HPP

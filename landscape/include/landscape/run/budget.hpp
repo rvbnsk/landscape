@@ -1,7 +1,4 @@
-#ifndef LSC_RUN_BUDGET_HPP
-#define LSC_RUN_BUDGET_HPP
+#pragma once
 
 namespace lsc {
 }  // namespace lsc
-
-#endif  // LSC_RUN_BUDGET_HPP

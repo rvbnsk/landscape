@@ -1,5 +1,4 @@
-#ifndef LSC_CORE_CONCEPTS_HPP
-#define LSC_CORE_CONCEPTS_HPP
+#pragma once
 
 #include <concepts>
 #include <landscape/core/evaluated.hpp>
@@ -86,5 +85,3 @@ concept Observer = Problem<P>
                       };
 
 }  // namespace lsc
-
-#endif  // LSC_CORE_CONCEPTS_HPP

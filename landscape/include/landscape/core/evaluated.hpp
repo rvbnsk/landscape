@@ -1,5 +1,4 @@
-#ifndef LSC_CORE_EVALUATED_HPP
-#define LSC_CORE_EVALUATED_HPP
+#pragma once
 
 #include <concepts>
 
@@ -13,5 +12,3 @@ struct evaluated {
 };
 
 }  // namespace lsc
-
-#endif  // LSC_CORE_EVALUATED_HPP
